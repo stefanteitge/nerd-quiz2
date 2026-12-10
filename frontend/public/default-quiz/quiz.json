@@ -1314,6 +1314,27 @@
       "tags": [
         "SWOGT 27"
       ]
+    },
+    {
+      "id": "fastfood-most-stores",
+      "title": "Which fast food chain had the most locations worldwide in 2026?",
+      "explanation": "The Chinese ice cream and tea chain Mixue has over 50,000 stores, more than McDonald's (around 45,000) and Burger King (around 20,000). Source: https://fortune.com/2025/12/03/chinese-ice-cream-chain-mixue-united-states-mcdonalds/",
+      "options": {
+        "red": {
+          "answer": "Mixue",
+          "correct": true
+        },
+        "green": {
+          "answer": "McDonald's"
+        },
+        "both": {
+          "answer": "Burger King"
+        }
+      },
+      "questionImage": "default2.png",
+      "tags": [
+        "SWOGT 27"
+      ]
     }
   ]
 }
