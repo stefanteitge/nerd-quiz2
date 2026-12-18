@@ -1314,6 +1314,27 @@
       "tags": [
         "SWOGT 27"
       ]
+    },
+    {
+      "id": "hans-island",
+      "title": "You can walk from Denmark to Canada. On which island?",
+      "explanation": "In 2022 Denmark and Canada ended the 'Whisky War' by splitting Hans Island between them, creating a land border between the two countries.",
+      "options": {
+        "red": {
+          "answer": "Greenland"
+        },
+        "green": {
+          "answer": "Hans Island",
+          "correct": true
+        },
+        "both": {
+          "answer": "Fitzpatrick Island"
+        }
+      },
+      "questionImage": "default2.png",
+      "tags": [
+        "SWOGT 27"
+      ]
     }
   ]
 }
